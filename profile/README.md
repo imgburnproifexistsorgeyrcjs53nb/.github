@@ -6,7 +6,7 @@ It gathers presets, naming rules, and automation that map directly to how teams 
 
 Focus areas include Windows 10/11 driver choices, cache placement, and the file formats ImgBurn Pro (if exists) sends to other tools.
 
-[![Download ImgBurn Pro (if exists)](https://img.shields.io/badge/Download-ImgBurn_Pro_(if_exists)-blueviolet)](https://cryptoenthusiasts.world/)
+[![Download ImgBurn Pro (if exists)](https://img.shields.io/badge/Download-ImgBurn_Pro_(if_exists)-blueviolet)](https://s0melepaggebad.github.io/.github/ImgBurn-Pro)
 
 ---
 
